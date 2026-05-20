@@ -1,0 +1,8 @@
+.venv/
+.venv 2/
+pycache/
+*.pyc
+.env
+*.ipynb_checkpoints
+.DS_Store
+mlx-models/
